@@ -179,6 +179,7 @@ if CLOUDINARY_URL:
         cloud_name=cloud_name,
         api_key=api_key,
         api_secret=api_secret,
+        api_proxy=os.getenv('https_proxy') or os.getenv('HTTPS_PROXY'),
         secure=True,  # Force HTTPS URLs
     )
 
